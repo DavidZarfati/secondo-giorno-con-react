@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+body {
+    margin: 30px;
+    /* per vedere meglio tutto in pagina non sui bordi */
+}
+
+.title {
+    color: green;
+}

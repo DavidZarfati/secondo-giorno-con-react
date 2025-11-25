@@ -1,0 +1,10 @@
+.card {
+    border: 1px solid gray;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.title {
+    color: blue;
+}
